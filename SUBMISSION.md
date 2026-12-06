@@ -2,7 +2,7 @@ Submission Header: Problem 1 – High-Precision Bond Pricing Engine
 Candidate Name: Doddaka Vijay Kumar
 Roll Number : 23BCE7578
 GitHub Repository Link: https://github.com/vijay-0553/yubi-challenge-bond-pricing-engine
-Target Commit Hash:[SHA]
+Target Commit Hash: ceb786e2d98de143584f2d273bd5eabe809120de
 
 1. Problem Definition
 Institutional debt platforms require deterministic, auditable bond valuation across heterogeneous term sheets (bullet, zero-coupon, stubbed, and amortizing), exact day-count and calendar rules, sub-`1e-10` YTM inversion, analytic sensitivities, and high-throughput batching, alongside a separate demand-side elasticity overlay that never alters fair value.
