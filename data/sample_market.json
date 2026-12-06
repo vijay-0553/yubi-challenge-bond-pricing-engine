@@ -1,0 +1,29 @@
+{
+  "settlement_date": "2025-04-15",
+  "simple_yield_last_period": false,
+  "bond_yields": {
+    "YUBI-CORP-5Y-30360": "0.0715",
+    "YUBI-ZERO-3Y-ACT365": "0.0640",
+    "YUBI-STUB-ISDA": "0.0695",
+    "YUBI-AMORT-2Y-Q": "0.0820",
+    "YUBI-LONG-30Y": "0.0660"
+  },
+  "zero_curve": {
+    "compounding": "continuous",
+    "points": [
+      {"tenor": "0.25", "rate": "0.0610"},
+      {"tenor": "1.0", "rate": "0.0645"},
+      {"tenor": "3.0", "rate": "0.0680"},
+      {"tenor": "5.0", "rate": "0.0710"},
+      {"tenor": "10.0", "rate": "0.0735"},
+      {"tenor": "30.0", "rate": "0.0745"}
+    ]
+  },
+  "demand_series": {
+    "bond_id": "YUBI-CORP-5Y-30360",
+    "current_price": 101.08,
+    "target_volume_change": 0.10,
+    "prices": [98.50, 99.40, 100.20, 101.00, 101.85, 102.60, 103.40],
+    "quantities": [145.0, 132.0, 121.0, 110.0, 99.0, 91.0, 82.0]
+  }
+}

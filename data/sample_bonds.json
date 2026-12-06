@@ -1,0 +1,61 @@
+[
+  {
+    "bond_id": "YUBI-CORP-5Y-30360",
+    "issue_date": "2024-01-15",
+    "maturity_date": "2029-01-15",
+    "coupon_rate": "0.075",
+    "frequency": "semi-annual",
+    "day_count": "30/360 US",
+    "business_day_convention": "Modified Following",
+    "face_value": "100",
+    "redemption_value": "100"
+  },
+  {
+    "bond_id": "YUBI-ZERO-3Y-ACT365",
+    "issue_date": "2024-06-01",
+    "maturity_date": "2027-06-01",
+    "coupon_rate": "0",
+    "frequency": "semi-annual",
+    "day_count": "ACT/365F",
+    "business_day_convention": "Following",
+    "face_value": "100",
+    "redemption_value": "100"
+  },
+  {
+    "bond_id": "YUBI-STUB-ISDA",
+    "issue_date": "2025-02-01",
+    "first_coupon_date": "2025-06-15",
+    "maturity_date": "2028-06-15",
+    "coupon_rate": "0.068",
+    "frequency": "semi-annual",
+    "day_count": "ACT/ACT (ISDA)",
+    "business_day_convention": "Following",
+    "face_value": "100",
+    "redemption_value": "100"
+  },
+  {
+    "bond_id": "YUBI-AMORT-2Y-Q",
+    "issue_date": "2025-01-01",
+    "maturity_date": "2027-01-01",
+    "coupon_rate": "0.082",
+    "frequency": "quarterly",
+    "day_count": "30E/360",
+    "business_day_convention": "Unadjusted",
+    "face_value": "100",
+    "amortization_schedule": [
+      "12.5", "12.5", "12.5", "12.5",
+      "12.5", "12.5", "12.5", "12.5"
+    ]
+  },
+  {
+    "bond_id": "YUBI-LONG-30Y",
+    "issue_date": "2020-05-15",
+    "maturity_date": "2050-05-15",
+    "coupon_rate": "0.0625",
+    "frequency": "semi-annual",
+    "day_count": "ACT/360",
+    "business_day_convention": "Unadjusted",
+    "face_value": "100",
+    "redemption_value": "100"
+  }
+]
